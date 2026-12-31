@@ -1,6 +1,8 @@
 homepage: "https://agents.boostyourleads.ca"
 documentation: "https://agents.boostyourleads.ca"
 versions:
+  - sha: "3e2f30c2bd0fa556c53c7de4de06dc31c8f72d96"
+    changeNotes: "Upgrade to v2.2: Installation Write Key support, native GTM Consent Mode v2 (access_consent), conversion parameters + automatic GA4 dataLayer fallback (transaction_id, quote_id, opaque user_id), cross-subdomain cookie sharing, all 18 ad/affiliate click IDs, and 5 GTM sandbox unit tests."
   - sha: "7895896651e12296e06e647aa3403099c9cc78d1"
     changeNotes: "Upgrade to v2.1.0 first-party SDK contract (back-end.boostyourleads.ca/byl-tag.js) with consent-first tracking, CSPRNG visitor ID, SPA support, and multi-channel click-ID capture."
   - sha: "517eb70afb1c4233f2a636a6d5f01316ecb20f52"
